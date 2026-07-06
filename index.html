@@ -2,13 +2,30 @@
 <!DOCTYPE html>
 <html>
   <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Copse&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css">
     <meta charset="utf-8">
     <title>Change Calculator</title>
   </head>
   <body>
     <!-- Write your markup here -->
-
-    <!-- Don't forget to add your <script> tag here -->
-
+     <div id="calculator">
+      <div id="brand-label">CASIO</div>
+    
+     <div id="calculator-header">
+    <h1>Change Calculator</h1>
+    </div>
+    <input type="number" id="amount-due" placeholder="Enter amount due">
+    <input type="number" id="amount-received" placeholder="Enter amount received">    <!-- Don't forget to add your <script> tag here -->
+    <button id="calculate-change">Calculate</button>
+    <p id="dollars-output"> Dollars</p>
+    <p id="quarters-output"> Quarters</p>
+    <p id="dimes-output"> Dimes</p>
+    <p id="nickels-output"> Nickels</p>
+    <p id="pennies-output"> Pennies</p>
+    </div>
+    <script src="main.js"></script>
   </body>
 </html>
